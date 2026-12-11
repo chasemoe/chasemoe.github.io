@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chase Camp</title>
+<meta name="claude:search" content="A personal portfolio website for a finance professional with separate Home, Experience, Toolkit and About pages, photo spots, company logos and contact links. Calm navy, light blue and gray colours on white with clean sans serif type. A resume site or personal homepage.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<!-- ANALYTICS (Umami) -->
+<script defer src="https://cloud.umami.is/script.js" data-website-id="b20afc7a-465a-4936-b5b4-d15839ffc08f"></script>
+<style>
+:root{color-scheme:light dark;--navy:#13233f;--blue:#2f5d9e;--sky:light-dark(#e6eef8,#18243a);--bg:light-dark(#ffffff,#0d1320);--soft:light-dark(#f3f5f8,#151d2d);--ink:light-dark(#111827,#e8edf5);--mute:light-dark(#5b6574,#a3adbd);--line:light-dark(#e3e7ee,#263248);--head:light-dark(#13233f,#dbe7f5);--link:light-dark(#2f5d9e,#9cc0ee)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;font-weight:700;line-height:1.05;margin:0;color:var(--head)}
+h2{font-size:clamp(32px,5vw,48px);margin-bottom:12px}
+.lede{color:var(--mute);font-size:19px;max-width:60ch;margin:0 0 36px}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.page{display:none;padding:clamp(48px,7vw,88px) 0}.page.on{display:block}
+.note{font-size:13px;color:var(--mute);margin-top:6px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--navy);color:#fff}
+nav .wrap{display:flex;align-items:center;gap:6px 18px;min-height:64px;flex-wrap:wrap;padding-block:8px}
+nav .me{font-family:"Inter Tight";font-weight:800;font-size:20px;margin-right:auto;text-decoration:none}
+nav .tab{text-decoration:none;font-weight:500;font-size:15px;padding:8px 4px;opacity:.8;border-bottom:2px solid transparent}
+nav .tab:hover,nav .tab.on{opacity:1;border-color:#9cc0ee}
+nav .pill{background:#fff;color:var(--navy);text-decoration:none;font-weight:600;font-size:15px;padding:8px 16px;border-radius:999px}
+nav .pill.ln{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.45)}
+@media(max-width:700px){nav .me{width:100%}}
+</style>
+<nav><div class="wrap">
+  <a class="me" href="#home">Chase Camp</a>
+  <a class="tab" href="#home">Home</a>
+  <a class="tab" href="#experience">Experience</a>
+  <a class="tab" href="#toolkit">Toolkit</a>
+  <a class="tab" href="#about">About me</a>
+  <a class="pill ln" href="https://www.linkedin.com/in/chase-camp" data-umami-event="LinkedIn (top bar)">LinkedIn</a>
+  <a class="pill" href="ChaseCampResume.pdf" data-umami-event="Resume (top bar)">Resume</a>
+</div></nav>
+
+<!-- ========== HOME ========== -->
+<style>
+#home{background:var(--sky);padding-bottom:0}
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:48px;align-items:end}
+.hero h1{font-size:clamp(48px,8vw,92px);letter-spacing:-.02em;font-weight:800}
+.hero .role{font-size:clamp(19px,2.2vw,24px);color:var(--link);margin:16px 0 22px;font-weight:600}
+.hero p{max-width:46ch;margin:0 0 26px}
+.tags{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:36px}
+.tags span{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:15px;font-weight:500}
+.photo{position:relative;border-radius:24px 24px 0 0;overflow:hidden;background:#c9d8ec;aspect-ratio:4/5;display:grid;place-items:center}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.photo .ph{color:var(--navy);opacity:.75;font-size:15px;text-align:center;padding:20px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:56px}
+.cta a{text-decoration:none;font-weight:600;padding:13px 22px;border-radius:999px;background:var(--navy);color:#fff;min-height:44px}
+.cta a.o{background:transparent;color:var(--head);border:1.5px solid var(--head)}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}.photo{aspect-ratio:1/1;max-height:460px}}
+.strip{background:var(--navy);color:#fff}
+.strip .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:24px;padding-block:32px}
+.strip strong{display:block;font-family:"Inter Tight";font-size:30px;font-weight:800}
+.strip span{font-size:15px;color:#c9d8ec}
+</style>
+<section class="page" id="home">
+  <div class="wrap hero">
+    <div>
+      <h1>Chase Camp</h1>
+      <div class="role">Senior Financial Analyst · FP&amp;A</div>
+      <p>I build revenue forecasts, explain the variances behind them, and partner with sales, product and business teams to turn the numbers into decisions. Five years across payments and healthcare, with a start in banking.</p>
+      <div class="tags"><span>Revenue Forecasting</span><span>Variance Analysis</span><span>Business Partnering</span><span>FP&amp;A</span><span>Finance ERPs</span></div>
+      <div class="cta"><a href="#experience">See my experience</a><a class="o" href="#contact">Get in touch</a></div>
+    </div>
+    <div class="photo" data-img="images/chase-main.jpg"><div class="ph">Your photo goes here<br>images/chase-main.jpg</div></div>
+  </div>
+</section>
+<div class="strip" id="homestrip"><div class="wrap">
+  <div><strong>~$200M</strong><span>annual revenue stream forecast at Visa</span></div>
+  <div><strong>5 years</strong><span>in corporate finance and FP&amp;A</span></div>
+  <div><strong>3 rotations</strong><span>through CVS Health's finance program</span></div>
+  <div><strong>Michigan</strong><span>B.A. Economics, University Honors</span></div>
+</div></div>
+
+<!-- ========== EXPERIENCE ========== -->
+<style>
+.job{display:grid;grid-template-columns:64px minmax(0,1fr);gap:22px;padding:34px 0;border-top:1px solid var(--line)}
+.logo{width:64px;height:64px;border-radius:14px;background:#fff;border:1px solid var(--line);display:grid;place-items:center;overflow:hidden;font-family:"Inter Tight";font-weight:800;color:var(--navy);font-size:20px}
+.logo img{width:80%;height:80%;object-fit:contain}
+.job h3{font-size:26px}
+.meta{color:var(--mute);margin:4px 0 14px;font-size:16px}
+.meta b{color:var(--ink);font-weight:600}
+.job ul{margin:0;padding-left:20px;max-width:75ch}.job li{margin-bottom:8px}
+.job li a{color:var(--link);font-weight:600}
+.rots{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px;margin-top:6px}
+.rot{background:var(--soft);border-radius:16px;padding:20px 22px;border-top:3px solid var(--blue)}
+.rot h4{font-family:"Inter Tight";font-size:19px;margin:0;color:var(--head)}
+.rot .rm{font-size:14px;color:var(--mute);margin:2px 0 10px}
+.rot ul{padding-left:18px;font-size:16px}
+@media(max-width:560px){.job{grid-template-columns:minmax(0,1fr);gap:14px}}
+</style>
+<section class="page" id="experience"><div class="wrap">
+  <h2>Experience</h2>
+  <p class="lede">Payments, healthcare and banking, with forecasting and business partnering running through all of it.</p>
+  <div id="jobs"></div>
+</div></section>
+
+<!-- ========== TOOLKIT ========== -->
+<style>
+.tk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:20px}
+.tk>div{background:var(--soft);border-radius:20px;padding:26px}
+.tk h3{font-size:21px;margin-bottom:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:6px 13px;font-size:15px}
+</style>
+<section class="page" id="toolkit"><div class="wrap">
+  <h2>Toolkit</h2>
+  <p class="lede">What I bring to a finance team, from the models to the meetings.</p>
+  <div class="tk" id="tk"></div>
+</div></section>
+
+<!-- ========== ABOUT ========== -->
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start}
+.about p{margin:0 0 16px;max-width:62ch}
+.gal{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.gal .photo{border-radius:18px;aspect-ratio:1/1;background:var(--sky)}
+.gal .photo:first-child{grid-column:1/-1;aspect-ratio:16/10}
+.gal .ph{color:var(--head)}
+.offs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:20px;margin-top:56px}
+.offs div{border-top:3px solid var(--blue);padding-top:18px}
+.offs h3{font-size:22px;margin-bottom:8px}
+.offs p{margin:0;color:var(--mute)}
+.offs i{color:var(--ink);font-style:italic}
+@media(max-width:820px){.about{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="page" id="about"><div class="wrap">
+  <div class="about">
+    <div>
+      <h2>About me</h2>
+      <p>I grew up in Michigan, studied Economics in Ann Arbor, and now live in San Francisco. I started my career in healthcare finance at CVS Health, moved into payments at Visa, and I'm happiest when the work connects numbers to real business decisions.</p>
+      <p>Outside of work, here's what I'm into these days.</p>
+    </div>
+    <div class="gal">
+      <div class="photo" data-img="images/chase-2.jpg"><div class="ph">Photo · images/chase-2.jpg</div></div>
+      <div class="photo" data-img="images/chase-3.jpg"><div class="ph">Photo · images/chase-3.jpg</div></div>
+      <div class="photo" data-img="images/chase-4.jpg"><div class="ph">Photo · images/chase-4.jpg</div></div>
+    </div>
+  </div>
+  <div class="offs" id="off"></div>
+</div></section>
+
+<!-- ========== CONTACT (on every page) ========== -->
+<style>
+.contact{background:var(--navy);color:#fff;padding:56px 0}
+.contact .wrap{display:flex;flex-wrap:wrap;gap:28px;align-items:end;justify-content:space-between}
+.contact h2{color:#fff}
+.contact p{margin:0;color:#c9d8ec;max-width:46ch}
+.links{display:flex;flex-wrap:wrap;gap:12px}
+.links a{background:#fff;color:var(--navy);text-decoration:none;font-weight:600;padding:13px 22px;border-radius:999px;min-height:44px}
+.links a.o{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.45)}
+footer{padding:22px 0;font-size:14px;color:var(--mute)}
+</style>
+<section class="contact" id="contact"><div class="wrap">
+  <div>
+    <h2>Let's talk</h2>
+    <p>Hiring for FP&amp;A, strategic finance or healthcare finance? Or just want to talk Detroit sports? Reach out.</p>
+    <p id="emailtxt" style="margin-top:10px;font-size:15px">campc@umich.edu</p>
+  </div>
+  <div class="links">
+    <a id="emaillink" href="mailto:campc@umich.edu" data-umami-event="Email">Email me</a>
+    <a class="o" href="https://www.linkedin.com/in/chase-camp" data-umami-event="LinkedIn (contact)">LinkedIn</a>
+    <a class="o" href="ChaseCampResume.pdf" data-umami-event="Resume (contact)">Resume</a>
+  </div>
+</div></section>
+<footer><div class="wrap">© 2026 Chase Camp</div></footer>
+
+<script>
+{
+/* ===== EDIT YOUR CONTENT HERE ===== */
+const EMAIL = "campc@umich.edu";
+
+/* A bullet can be plain text, or {text, link, url} to add a hyperlink */
+const jobs = [
+ {co:"Visa", logo:"logos/visa.png", t:"Senior Financial Analyst, Acceptance Solutions", when:"Sept 2025 to Present", where:"San Francisco, CA", b:[
+  "Partner with Sales, Product, Finance and Technology teams to set revenue targets, guide budget decisions and deliver insights for strategic planning",
+  "Own forecasting, monthly close and variance analysis for a global revenue stream across all regions",
+  "Rebuilt revenue forecasting models with automated variance checks and built in controls, significantly reducing manual review time",
+  "Run T&E planning and weekly headcount analyses to model budget impact",
+  "Lead financial systems integration across all global regions, building Tableau reporting with internal teams and testing it for finance and non finance users",
+  "Use AI tools like Copilot, Claude and ChatGPT to automate recurring reporting and speed up variance analysis"]},
+ {co:"CVS Health", logo:"logos/cvs.png", t:"Finance Rotational Program (FLDP)", when:"Jan 2022 to Sept 2025", where:"", rots:[
+  {h:"Medicaid", r:"Senior Financial Analyst · June 2024 to Sept 2025", b:[
+   "Analyzed New Jersey Medicaid financials to pinpoint cost drivers and unfavorable variances, supporting cost containment",
+   "Ran variance analysis across Medicaid cost centers to support annual forecasting and planning in Hyperion",
+   "Led premium billing and reconciliation for a state Medicaid contract and helped reduce processing delays"]},
+  {h:"Specialty Pharmacy", r:"Financial Analyst · June 2023 to June 2024", b:[
+   "Led budgeting, forecasting and variance reporting for a major specialty pharmacy revenue stream, supporting executive decisions on margin",
+   "Rebuilt the expense model in Excel and Anaplan, improving forecast accuracy"]},
+  {h:"Medical Economics", r:"Financial Analyst · Jan 2022 to June 2023", b:[
+   "Used SAS to analyze shared savings contract performance and automate ACO reporting, saving the team time each cycle",
+   "Supported provider deals that generated realized savings across regional networks"]}
+ ]},
+ {co:"Bank of America", logo:"logos/bofa.png", t:"Treasury Sales Analyst", when:"July 2021 to Dec 2021", where:"San Francisco, CA", b:[
+  "Worked with bank colleagues to match liquidity and treasury management products to clients of all sizes across payments, trade and supply chain",
+  "Used account analysis to map client revenue streams and find new income opportunities"]},
+ {co:"University of Michigan", logo:"logos/umich.png", t:"B.A. Economics, University Honors", when:"Class of 2021", where:"Ann Arbor, MI", b:[
+  {text:"Director of Marketing and Outreach, ", link:"Wolverine Support Network", url:"https://www.umichwsn.org"},
+  "Campus Information Center",
+  "LEAD Scholar"]}
+];
+
+const toolkit = [
+ {h:"Finance", t:["Revenue forecasting","Variance analysis","Budgeting and planning","Financial modeling","Scenario analysis","Month end close","Journal entries","Opex management","Headcount and T&E forecasting","KPI reporting","Valuation frameworks"]},
+ {h:"Partnering", t:["Business partnering with sales and product","Executive presentations","Cross functional collaboration","Storytelling with data","Stakeholder management","Translating numbers for non finance teams","Leading process improvements"]},
+ {h:"Systems", t:["Microsoft Excel (Advanced)","Microsoft Office Suite","Google Workspace","Anaplan","Oracle Hyperion","SAP S/4HANA","Tableau","SAS","Quickbase"]},
+ {h:"Always learning", t:["SQL","AI tools for finance (Claude, Copilot, ChatGPT)","Python","CFI FP&A Professional (in progress)","Conversational Spanish"]}
+];
+
+/* Use <i>...</i> around a title to italicize it */
+const off = [
+ {h:"Detroit sports", p:"Lions, Tigers, Pistons, Red Wings, and Michigan football every fall Saturday."},
+ {h:"Reading", p:"Currently reading <i>Golden Son</i>. All time favorites: <i>A Thousand Splendid Suns</i> and <i>Red Dragon</i>."},
+ {h:"Movies", p:"Last great one I saw: <i>Obsession</i>. Will always rewatch: <i>Home Alone 2</i>."},
+ {h:"Bringing people together", p:"I lead events for Visa's young professionals group in San Francisco, including its flagship annual event."}
+];
+/* ===== END OF CONTENT ===== */
+
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ital=s=>esc(s).replace(/&lt;i&gt;(.*?)&lt;\/i&gt;/g,'<i>$1</i>');
+const ini=s=>s.split(' ').filter(w=>/^[A-Z]/.test(w)).map(w=>w[0]).join('').slice(0,3);
+const li=x=>typeof x==='string'?`<li>${esc(x)}</li>`:`<li>${esc(x.text||'')}<a href="${esc(x.url)}" target="_blank" rel="noopener" data-umami-event="${esc(x.link)}">${esc(x.link)}</a></li>`;
+const ul=b=>b.length?`<ul>${b.map(li).join('')}</ul>`:'';
+
+document.getElementById('jobs').innerHTML=jobs.map(j=>`<div class="job">
+  <div class="logo" data-i="${esc(ini(j.co))}"><img src="${esc(j.logo)}" alt="${esc(j.co)} logo"></div>
+  <div><h3>${esc(j.co)}</h3><div class="meta"><b>${esc(j.t)}</b> · ${esc(j.when)}${j.where?' · '+esc(j.where):''}</div>
+  ${j.rots?`<div class="rots">${j.rots.map(r=>`<div class="rot"><h4>${esc(r.h)}</h4><div class="rm">${esc(r.r)}</div>${ul(r.b)}</div>`).join('')}</div>`:ul(j.b)}</div></div>`).join('');
+
+document.getElementById('tk').innerHTML=toolkit.map(c=>`<div><h3>${esc(c.h)}</h3><div class="chips">${c.t.map(x=>`<span>${esc(x)}</span>`).join('')}</div></div>`).join('');
+document.getElementById('off').innerHTML=off.map(o=>`<div><h3>${esc(o.h)}</h3><p>${ital(o.p)}</p></div>`).join('');
+
+document.getElementById('emailtxt').textContent=EMAIL;
+document.getElementById('emaillink').href='mailto:'+EMAIL;
+
+document.querySelectorAll('.logo img').forEach(img=>{
+  const fail=()=>{const d=img.parentElement;d.textContent=d.dataset.i};
+  img.addEventListener('error',fail);if(img.complete&&!img.naturalWidth)fail();
+});
+document.querySelectorAll('.photo[data-img]').forEach(box=>{
+  const img=new Image();img.alt='Chase Camp';
+  img.onload=()=>{box.innerHTML='';box.appendChild(img)};img.src=box.dataset.img;
+});
+
+/* pages (each page view is also sent to analytics, if installed) */
+const pages=['home','experience','toolkit','about'];
+const show=()=>{
+  let h=location.hash.slice(1);
+  if(h==='contact'){document.getElementById('contact').scrollIntoView();return}
+  if(!pages.includes(h))h='home';
+  pages.forEach(p=>document.getElementById(p).classList.toggle('on',p===h));
+  document.getElementById('homestrip').style.display=h==='home'?'':'none';
+  document.querySelectorAll('nav .tab').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+h));
+  window.scrollTo(0,0);
+  try{if(window.umami)umami.track(p=>({...p,url:'/'+h,title:'Chase Camp · '+h}))}catch(e){}
+};
+window.addEventListener('hashchange',show);show();
+}
+</script>
+</body>
+</html>
